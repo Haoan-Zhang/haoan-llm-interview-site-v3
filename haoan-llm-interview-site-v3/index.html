@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>安先生带您速通大模型面试经验及核心技术栈</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-wrap">
+        <div class="brand-mark">AZ</div>
+        <div class="brand-copy">
+          <div class="brand-title">安先生带您速通</div>
+          <div class="brand-subtitle">大模型面试经验及核心技术栈</div>
+        </div>
+      </div>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="搜索三级标题，例如 RoPE / DPO / RAG / KV Cache" />
+      </div>
+      <nav id="sidebarNav" class="nav-tree" aria-label="目录"></nav>
+    </aside>
+
+    <main class="main-panel">
+      <header class="hero-card">
+        <div class="hero-main">
+          <p class="hero-kicker">AI 面试教材式知识站</p>
+          <h1>安先生带您速通大模型面试经验及核心技术栈</h1>
+          <p class="hero-statement">声明：本网站由美国西北大学 Robert R. McCormick School of Engineering and Applied Science 毕业生 Haoan Z. 同学开发与部署，现在为测试阶段，并未真正上线。</p>
+        </div>
+        <div class="hero-stats" id="statGrid"></div>
+      </header>
+
+      <section class="workspace">
+        <article class="reader-card">
+          <div class="reader-top">
+            <div>
+              <div class="breadcrumbs" id="breadcrumbs"></div>
+              <p class="eyebrow" id="eyebrow">请选择左侧目录</p>
+              <h2 id="topicTitle">欢迎使用</h2>
+            </div>
+            <div class="mode-tabs" role="tablist" aria-label="内容模式">
+              <button class="mode-tab active" data-mode="concept" id="conceptTab">概念速通</button>
+              <button class="mode-tab" data-mode="interview" id="interviewTab">面经速通</button>
+            </div>
+          </div>
+          <div class="reader-layout">
+            <div id="topicBody" class="topic-body"></div>
+            <aside class="side-panel" id="mediaPanel"></aside>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
